@@ -1,0 +1,56 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "IvQyn2M0EJ9aOcWsJnGxW"
+uri = "file://artifacts/dedestream/public/dune2.png"
+type = "image"
+title = "Dune 2 movie poster"
+
+[[generated]]
+id = "MmShvIAKzdhBh3C2nr8mz"
+uri = "file://artifacts/dedestream/public/tlou.png"
+type = "image"
+title = "The Last of Us poster"
+
+[[generated]]
+id = "QvBP3br0fG2Im5SI7TdBM"
+uri = "file://artifacts/dedestream/public/stranger.png"
+type = "image"
+title = "Stranger Things poster"
+
+[[generated]]
+id = "vpJitPKhEkzeYQjBY6gBw"
+uri = "file://artifacts/dedestream/public/avengers.png"
+type = "image"
+title = "Avengers poster"
+
+[[generated]]
+id = "urlVFNBPWUJwo0oea_1oN"
+uri = "file://artifacts/dedestream/public/bb.png"
+type = "image"
+title = "Breaking Bad poster"
+
+[[generated]]
+id = "Ubm8HJT8CAgTZXUMKUiI4"
+uri = "file://artifacts/dedestream/public/got.png"
+type = "image"
+title = "Game of Thrones poster"
+
+[[generated]]
+id = "Hi8iprzTD7bgwcP5VF1Fs"
+uri = "file://artifacts/dedestream/public/hotd.png"
+type = "image"
+title = "House of the Dragon poster"
+
+[[generated]]
+id = "6_VLSUdP7AaHHfeuZj6ph"
+uri = "file://artifacts/dedestream/public/oppenheimer.png"
+type = "image"
+title = "Oppenheimer poster"
+
+[[generated]]
+id = "CeJY59zfMdtpQsiRoZ6BC"
+uri = "file://artifacts/dedestream/public/avatar.png"
+type = "image"
+title = "Avatar poster"
